@@ -33,7 +33,7 @@ const ngoSchema = {
 
 <Base
   title="Exo Latina - L'innovazione contro l'esodo giovanile"
-  description="Exo Latina è un'associazione no-profit contro l'esodo giovanile involontario: mettiamo in rete talenti per creare opportunità nel territorio pontino."
+  description="Mettiamo in connessione persone, competenze e idee per creare nuove opportunità a Latina e nel territorio pontino."
 >
   <JsonLd data={ngoSchema} />
   <Header />
@@ -43,27 +43,35 @@ const ngoSchema = {
     <section class="border-t border-pietra">
       <div class="mx-auto max-w-page px-6 py-16 md:py-24">
         <h2 class="font-titoli font-semibold text-verde">Cosa facciamo</h2>
+        <p class="mt-4 max-w-prose text-body">
+          Crediamo che un territorio cresca quando le persone hanno la possibilità
+          di esprimere il proprio potenziale, condividere competenze e trasformare
+          le idee in progetti. Per questo lavoriamo su tre fronti:
+        </p>
         <div class="mt-10 grid gap-x-8 gap-y-10 border-t border-pietra pt-10 md:grid-cols-4">
           <div class="md:col-span-2 md:border-r md:border-pietra md:pr-8">
             <h3 class="font-titoli font-semibold text-verde">Exodus Community</h3>
             <p class="mt-3 text-body">
-              Trasformiamo il brain-drain in brain-gain: mettiamo in rete
-              expat e talenti locali per far crescere le loro terre d'origine.
+              Mettiamo in rete persone, talenti e professionisti, anche lontani
+              dal proprio territorio d'origine, per condividere esperienze,
+              competenze e opportunità e contribuire alla crescita di Latina.
             </p>
           </div>
           <div class="md:border-r md:border-pietra md:pr-8">
             <h3 class="font-titoli font-semibold text-verde">Progetti nelle scuole</h3>
             <p class="mt-3 text-body">
-              Portiamo cultura imprenditoriale tra i banchi, perché la
-              crescita di un territorio nasce dall'istruzione e
-              dall'autoimprenditorialità.
+              Portiamo l'imprenditorialità e l'innovazione tra i banchi.
+              Accompagniamo studentesse e studenti nello sviluppo di idee,
+              competenze e progetti, mettendoli in connessione con le realtà e
+              gli attori di valore presenti sul territorio.
             </p>
           </div>
           <div>
             <h3 class="font-titoli font-semibold text-verde">Eventi</h3>
             <p class="mt-3 text-body">
-              Organizziamo occasioni in cui le visioni diventano azione,
-              nelle aree periferiche, pigre e all'ombra di grandi città.
+              Creiamo occasioni di incontro e confronto tra giovani,
+              professionisti, imprese e realtà del territorio. Perché dalle
+              connessioni possono nascere collaborazioni e nuove opportunità.
             </p>
           </div>
         </div>
@@ -97,23 +105,32 @@ const ngoSchema = {
 
     <section class="border-t border-pietra bg-nebbia">
       <div class="mx-auto max-w-page px-6 py-16 md:py-24">
-        <h2 class="font-titoli font-semibold text-verde">Parte di una rete più grande</h2>
+        <h2 class="font-titoli font-semibold text-verde">Il cambiamento si costruisce insieme</h2>
         <p class="mt-4 max-w-prose text-body">
-          Da Exo Latina è nata Exo Italia: altre sedi locali portano lo
-          stesso metodo in altri territori.
+          Exo è un'associazione fatta di persone che scelgono di mettere a
+          disposizione tempo e competenze per creare opportunità sul territorio.
+          Puoi contribuire anche tu, entrando a far parte della community.
         </p>
-        <a href={withBase("/rete")} class="btn btn-secondary mt-8">Scopri la rete</a>
-      </div>
-    </section>
-
-    <section class="border-t border-pietra bg-verde text-carta">
-      <div class="mx-auto max-w-page px-6 py-16 text-center md:py-24">
-        <h2 class="font-titoli font-semibold">Vuoi far parte del cambiamento?</h2>
-        <p class="mx-auto mt-4 max-w-prose text-body-lg text-carta/85">
-          Entra nella community, proponi una collaborazione, oppure aiutaci
-          a portare Exo dove ancora non c'è.
-        </p>
-        <a href={withBase("/contatti")} class="btn mt-8 bg-carta text-verde hover:bg-carta/90">Entra nella community</a>
+        <div class="mt-10 grid gap-8 md:grid-cols-2">
+          <div class="border-t border-pietra pt-6">
+            <h3 class="font-titoli font-semibold text-verde">Diventa volontario</h3>
+            <p class="mt-3 text-body">
+              Partecipa alle attività, collabora ai progetti e contribuisci
+              alle iniziative di Exo. Non serve avere già tutte le competenze:
+              puoi mettere a disposizione quello che sai e imparare insieme
+              agli altri.
+            </p>
+            <a href={withBase("/contatti")} class="btn btn-secondary mt-6">Partecipa a Exo</a>
+          </div>
+          <div class="border-t border-pietra pt-6">
+            <h3 class="font-titoli font-semibold text-verde">Diventa socio</h3>
+            <p class="mt-3 text-body">
+              Entra a far parte dell'associazione e sostieni le sue attività
+              attraverso la quota associativa annuale.
+            </p>
+            <a href={withBase("/contatti")} class="btn btn-secondary mt-6">Contattaci per saperne di più</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
